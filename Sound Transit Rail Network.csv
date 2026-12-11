@@ -1,0 +1,63 @@
+﻿Station 1,Station 2,Distance,Type
+Lynnwood City Center,Mountlake Terrace,2.3,Link
+Mountlake Terrace,Shoreline North/185th,1.5,Link
+Shoreline North/185th,Shoreline South/148th,1.9,Link
+Shoreline South/148th,Pinehurst,0.8,Link
+Pinehurst,Northgate,1.5,Link
+Northgate,Roosevelt,1.9,Link
+Roosevelt,U District,1.1,Link
+U District,University of Washington,0.9,Link
+University of Washington,Capitol Hill,2.3,Link
+Capitol Hill,Westlake,0.9,Link
+Westlake,Symphony,0.3,Link
+Symphony,Pioneer Square,0.4,Link
+Pioneer Square,International District/King Street,0.4,Link
+International District/King Street,Stadium,0.5,Shared
+Stadium,SODO,0.7,Link
+SODO,Beacon Hill,0.8,Link
+Beacon Hill,Mount Baker,0.7,Link
+Mount Baker,Columbia City,1.2,Link
+Columbia City,Othello,1.6,Link
+Othello,Rainier Beach,1.1,Link
+Rainier Beach,Tukwila International Blvd,4,Link
+Tukwila International Blvd,SeaTac/Airport,1.4,Link
+SeaTac/Airport,Angle Lake,1.6,Link
+Angle Lake,Kent Des Moines,2.3,Link
+Kent Des Moines,Star Lake,2.1,Link
+Star Lake,Federal Way Downtown,3,Link
+Federal Way Downtown,Star Lake,3,Link
+Judkins Park,International District/King Street,1.2,Link2
+Mercer Island,Judkins Park,3.4,Link2
+South Bellevue,Mercer Island,2,Link2
+East Main,South Bellevue,1.5,Link2
+Bellevue Downtown,East Main,0.5,Link2
+Wilburton,Bellevue Downtown,0.4,Link2
+Spring District,Wilburton,0.5,Link2
+BelRed,Spring District,0.6,Link2
+Overlake Village,BelRed,1.5,Link2
+Redmond Technology,Overlake Village,0.6,Link2
+Marymoor Village,Redmond Technology,1.9,Link2
+Downtown Redmond,Marymoor Village,0.5,Link2
+S 25th,Tacoma Dome,0.4,T Line
+Union Station,S 25th,0.4,T Line
+Convention Center,Union Station,0.3,T Line
+Theater District,Convention Center,0.2,T Line
+Old City Hall,Theater District,0.3,T Line
+S 4th,Old City Hall,0.3,T Line
+Stadium District,S 4th,0.4,T Line
+Tacoma General,Stadium District,0.4,T Line
+6th Ave,Tacoma General,0.2,T Line
+Hilltop District,6th Ave,0.4,T Line
+St Joseph,Hilltop District,0.5,T Line
+Everett,Mukilteo,5.2,Sounder
+Mukilteo,Edmonds,10.3,Sounder
+Edmonds,International District/King Street,15,Sounder
+International District/King Street,Tukwila,10.4,Shared
+Tukwila,Kent,5.3,Sounder
+Kent,Auburn,5.4,Sounder
+Auburn,Sumner,7.3,Sounder
+Sumner,Puyallup,2.5,Sounder
+Puyallup,Tacoma Dome,7,Sounder
+Tacoma Dome,South Tacoma,3.7,Shared
+South Tacoma,Lakewood,3.5,Sounder
+Lakewood,South Tacoma,3.5,Sounder
